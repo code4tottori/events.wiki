@@ -1,0 +1,6 @@
+## リンク
+
+- [鳥取県 | 県政情報の広報・広聴の報道提供資料の県政一般・報道提供資料](http://db.pref.tottori.jp/pressrelease.nsf/webview/E91470DBBE15096549257F5500093575?OpenDocument)
+- [鳥取県 | 県の組織と仕事・総務部・情報政策課・地域情報化の取組・イベント開催のお知らせ](http://www.pref.tottori.lg.jp/251031.htm)
+- [鳥取力](http://tottoriryoku.pref.tottori.jp/event_info_top.php?id=1050)
+- [鳥取力 / Facebook](https://www.facebook.com/tottoriryoku/posts/1280767981938533)
