@@ -15,7 +15,7 @@
 ### データ
 
 - [鳥取県オープンデータカタログ](http://db.pref.tottori.jp/opendataResearch.nsf/)
-- [鳥取県下の企業データベース（帝国データバンク提供：利用は本ワークショップ限り）](https://goo.gl/PqyiJO)
+- [鳥取県の産業概要データ（帝国データバンク提供：利用は本ワークショップ限り）](https://goo.gl/PqyiJO)
 
 ### 報道資料・ニュース
 
