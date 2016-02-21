@@ -12,6 +12,13 @@
 - [Code for Tottori](http://code4tottori.org/): Code for Tottoriのウェブサイト
 - [DoorKeeper](https://code4tottori.doorkeeper.jp/events/38469): 本イベントの参加申込ページ
 
+### 可視化事例
+
+- [LOCAL GOOD YOKOHAMA](http://yokohama.localgood.jp/)
+- [ヒロシマ・アーカイブ](http://hiroshima.mapping.jp/)
+- [海老名市政策マッピング](http://manifesto.mapping.jp/ebina/)
+- [RESASプロトタイプ](https://www.g-mark.org/award/describe/43287)
+
 ### データ
 
 - [鳥取県の産業概要データ（帝国データバンク提供：利用は本ワークショップ限り）](https://goo.gl/PqyiJO)
