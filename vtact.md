@@ -35,6 +35,15 @@
 
 - [The Speed Camera Lottery - The Fun Theory](https://www.youtube.com/watch?v=iynzHWwJXaA): IDEATION SHEETの例
 
+### GitHub
+
+1. GitHubアカウントを作成する。
+2. GitHub Organization `code4tottori` に招待＆参加する。
+3. (可能であれば) GitHub Organizationでのvisibilityをpublicにする。
+4. Team `{team-name}` を作る。
+5. レポジトリを作る。Teamと紐付ける。
+6. Gitterに `code4tottori/{team-name}` のチャンネルを作る。
+
 ### 報道資料・ニュース
 
 - [鳥取県 | 県政情報の広報・広聴の報道提供資料の県政一般・報道提供資料](http://db.pref.tottori.jp/pressrelease.nsf/webview/E91470DBBE15096549257F5500093575?OpenDocument)
