@@ -1,6 +1,7 @@
 # Two Weeks VolunTech Action〜二週間でエンジニアと未来を創ろう〜
 
-ハッシュタグ: `#vtact`
+- ハッシュタグは`#vtact`です。
+- [Twitter Search Timeline (#vtact) ](https://twitter.com/search?f=tweets&vertical=default&q=%23vtact&src=typd)
 
 # お役立ちリンク
 
