@@ -1,5 +1,7 @@
 # Two Weeks VolunTech Action〜二週間でエンジニアと未来を創ろう〜
 
+ハッシュタグ: `#vtact`
+
 # お役立ちリンク
 
 - [Gitter | code4tottori/events](https://gitter.im/code4tottori/events): 全員でリアルタイムに情報共有するためのチャットルームです。
