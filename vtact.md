@@ -11,7 +11,7 @@
 - [Code for Tottori](http://code4tottori.org/): Code for Tottoriのウェブサイト
 - [DoorKeeper](https://code4tottori.doorkeeper.jp/events/38469): 本イベントの参加申込ページ
 
-### 報道資料・ニュース等
+### 報道資料・ニュース
 
 - [鳥取県 | 県政情報の広報・広聴の報道提供資料の県政一般・報道提供資料](http://db.pref.tottori.jp/pressrelease.nsf/webview/E91470DBBE15096549257F5500093575?OpenDocument)
 - [鳥取県 | 情報政策課 イベント開催のお知らせ](http://www.pref.tottori.lg.jp/251031.htm)
