@@ -42,8 +42,8 @@
 2. GitHub Organization `code4tottori` に招待＆参加する。
     1. https://github.com/code4tottori からOwner権限のある方に招待してもらってください。
 3. (可能であれば) GitHub Organizationでのvisibilityをpublicにする。
-4. Team `{自分のチーム名}` を作る。
-5. レポジトリを作る。Teamと紐付ける。
+4. Team `{自分のチーム名}` を作る。（チームの誰か一人が作る。それ以外の人は*参加*してください）
+5. レポジトリを作る。Teamと紐付ける。（これもチームの一人が作ります）
 6. Gitterの https://gitter.im/code4tottori/events にアクセスしてみる。
 7. Gitterに `code4tottori/{自分のチーム名}` のチャンネルを作る。
 
