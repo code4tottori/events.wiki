@@ -4,6 +4,7 @@
 - [Twitter Search Timeline (#vtact)](https://twitter.com/search?f=tweets&vertical=default&q=%23vtact&src=typd)
 - [Facebookグループ (Code for Tottori)](https://www.facebook.com/groups/code4tottori/): Code for TottoriのFacebookグループです。まずはここに登録(๑˃̵ᴗ˂̵)و
 - [Gitter | code4tottori/events](https://gitter.im/code4tottori/events): 全員でリアルタイムに情報共有するためのチャットルームです。イベント当日や継続的にメンバーが連絡を取り合うことに使えます。
+- [GitHub Organization Code for Tottori](https://github.com/code4tottori): チームを作りましょう。
 - [Knowledge Connector](http://ja.idea.linkdata.org/idea/idea1s1785i): 本イベントで集まったアイデアなどをまとめるページです
 
 ### 各種情報
