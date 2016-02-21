@@ -4,12 +4,16 @@
 - [Twitter Search Timeline (#vtact)](https://twitter.com/search?f=tweets&vertical=default&q=%23vtact&src=typd)
 - [Facebookグループ (Code for Tottori)](https://www.facebook.com/groups/code4tottori/): Code for TottoriのFacebookグループです。まずはここに登録(๑˃̵ᴗ˂̵)و
 - [Gitter | code4tottori/events](https://gitter.im/code4tottori/events): 全員でリアルタイムに情報共有するためのチャットルームです。イベント当日や継続的にメンバーが連絡を取り合うことに使えます。
+- [Knowledge Connector](http://ja.idea.linkdata.org/idea/idea1s1785i): 本イベントで集まったアイデアなどをまとめるページです
 
-## リンク
+### 各種情報
 
-- [Knowledge Connector](http://ja.idea.linkdata.org/idea/idea1s1785i)
+- [Code for Tottori](http://code4tottori.org/): Code for Tottoriのウェブサイト
+- [DoorKeeper](https://code4tottori.doorkeeper.jp/events/38469): 本イベントの参加申込ページ
+
+### 報道資料・ニュース等
 
 - [鳥取県 | 県政情報の広報・広聴の報道提供資料の県政一般・報道提供資料](http://db.pref.tottori.jp/pressrelease.nsf/webview/E91470DBBE15096549257F5500093575?OpenDocument)
 - [鳥取県 | 県の組織と仕事・総務部・情報政策課・地域情報化の取組・イベント開催のお知らせ](http://www.pref.tottori.lg.jp/251031.htm)
-- [鳥取力](http://tottoriryoku.pref.tottori.jp/event_info_top.php?id=1050)
-- [鳥取力 / Facebook](https://www.facebook.com/tottoriryoku/posts/1280767981938533)
+- [鳥取力 | イベント詳細](http://tottoriryoku.pref.tottori.jp/event_info_top.php?id=1050)
+- [鳥取力| Facebook](https://www.facebook.com/tottoriryoku/posts/1280767981938533)
