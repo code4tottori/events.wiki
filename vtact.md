@@ -35,7 +35,7 @@
 
 - [The Speed Camera Lottery - The Fun Theory](https://www.youtube.com/watch?v=iynzHWwJXaA): IDEATION SHEETの例
 
-### GitHub
+### GitHub Organization `code4tottori` への参加
 
 1. GitHubアカウントを作成する。
     1. https://github.com/ にアクセスしてアカウントを作成してください。
