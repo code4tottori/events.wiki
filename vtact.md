@@ -16,6 +16,7 @@
 
 - [鳥取県の産業概要データ（帝国データバンク提供：利用は本ワークショップ限り）](https://goo.gl/PqyiJO)
 - [鳥取県オープンデータカタログ](http://db.pref.tottori.jp/opendataResearch.nsf/)
+- [国土数値情報ダウンロードサービス](http://nlftp.mlit.go.jp/ksj/)
 
 ### 可視化事例
 
