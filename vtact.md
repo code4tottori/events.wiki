@@ -31,6 +31,10 @@
 - [cocolis](http://wearable.at.webry.info/)
     - [小型IoTデバイスBL-01のご紹介 2016年2月21日 ビッグローブ株式会社](https://www.dropbox.com/s/rhjh7vuss2qk35h/BL-01%E7%B4%B9%E4%BB%8B%E8%B3%87%E6%96%9920160221.pdf?dl=0): 今日のためにお送り頂いた資料です。ぜひご覧ください。
 
+### ワークシート
+
+- [The Speed Camera Lottery - The Fun Theory](https://www.youtube.com/watch?v=iynzHWwJXaA): IDEATION SHEETの例
+
 ### 報道資料・ニュース
 
 - [鳥取県 | 県政情報の広報・広聴の報道提供資料の県政一般・報道提供資料](http://db.pref.tottori.jp/pressrelease.nsf/webview/E91470DBBE15096549257F5500093575?OpenDocument)
