@@ -14,8 +14,14 @@
 
 ### データ
 
-- [鳥取県オープンデータカタログ](http://db.pref.tottori.jp/opendataResearch.nsf/)
 - [鳥取県の産業概要データ（帝国データバンク提供：利用は本ワークショップ限り）](https://goo.gl/PqyiJO)
+- [鳥取県オープンデータカタログ](http://db.pref.tottori.jp/opendataResearch.nsf/)
+
+### ガジェット
+
+- [RICOH THETA S](https://theta360.com/ja/about/theta/s.html)
+- [cocolis](http://wearable.at.webry.info/)
+    - [小型IoTデバイスBL-01のご紹介 2016年2月21日 ビッグローブ株式会社](https://www.dropbox.com/s/rhjh7vuss2qk35h/BL-01%E7%B4%B9%E4%BB%8B%E8%B3%87%E6%96%9920160221.pdf?dl=0)
 
 ### 報道資料・ニュース
 
