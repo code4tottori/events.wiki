@@ -38,11 +38,14 @@
 ### GitHub
 
 1. GitHubアカウントを作成する。
+    1. https://github.com/ にアクセスしてアカウントを作成してください。
 2. GitHub Organization `code4tottori` に招待＆参加する。
+    1. https://github.com/code4tottori からOwner権限のある方に招待してもらってください。
 3. (可能であれば) GitHub Organizationでのvisibilityをpublicにする。
-4. Team `{team-name}` を作る。
+4. Team `{自分のチーム名}` を作る。
 5. レポジトリを作る。Teamと紐付ける。
-6. Gitterに `code4tottori/{team-name}` のチャンネルを作る。
+6. Gitterの https://gitter.im/code4tottori/events にアクセスしてみる。
+7. Gitterに `code4tottori/{自分のチーム名}` のチャンネルを作る。
 
 ### 報道資料・ニュース
 
