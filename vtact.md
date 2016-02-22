@@ -9,20 +9,21 @@
 
 ### チーム
 
-順不同です。
+（順不同です。適宜、編集をお願いします。）
 
-1. https://github.com/orgs/code4tottori/teams/hitoni-aeru-tottori
-2. https://github.com/orgs/code4tottori/teams/komochi40percent
-3. https://github.com/orgs/code4tottori/teams/inaba-no-shirousagi
-4. https://github.com/orgs/code4tottori/teams/murabito-a
-5. 
-6. 
-7. 
-8. 
-9. 
-10. 
-11. 
-12. 
+|チーム名|GitHub Team|Gitter|
+|-------|-----------|------|
+|hitoni-aeru-tottori|[hitoni-aeru-tottori](https://github.com/orgs/code4tottori/teams/hitoni-aeru-tottori)|[![Join the chat at https://gitter.im/code4tottori/hitoni-aeru-tottori](https://badges.gitter.im/code4tottori/hitoni-aeru-tottori.svg)](https://gitter.im/code4tottori/hitoni-aeru-tottori)|
+|komochi40percent|[komochi40percent](https://github.com/orgs/code4tottori/teams/komochi40percent)|[![Join the chat at https://gitter.im/code4tottori/komochi40percent](https://badges.gitter.im/code4tottori/komochi40percent.svg)](https://gitter.im/code4tottori/komochi40percent)|
+|イナバの白うさぎ|[inaba-no-shirousagi](https://github.com/orgs/code4tottori/teams/inaba-no-shirousagi)|[![Join the chat at https://gitter.im/code4tottori/inaba-no-shirousagi](https://badges.gitter.im/code4tottori/inaba-no-shirousagi.svg)](https://gitter.im/code4tottori/inaba-no-shirousagi)|
+|murabito-a|[murabito-a](https://github.com/orgs/code4tottori/teams/murabito-a)|[![Join the chat at https://gitter.im/code4tottori/murabito-a](https://badges.gitter.im/code4tottori/murabito-a.svg)](https://gitter.im/code4tottori/murabito-a)|
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
 
 ### 各種情報
 
