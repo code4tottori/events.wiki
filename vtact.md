@@ -9,7 +9,7 @@
 
 ### チーム
 
-全体での情報共有用のチャット [![Join the chat at https://gitter.im/code4tottori/events](https://badges.gitter.im/code4tottori/events.svg)](https://gitter.im/code4tottori/events)
+全体での情報共有用のチャットはこちら→ [![Join the chat at https://gitter.im/code4tottori/events](https://badges.gitter.im/code4tottori/events.svg)](https://gitter.im/code4tottori/events)
 
 （順不同です。適宜、編集をお願いします。）
 
