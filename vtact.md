@@ -7,6 +7,23 @@
 - [GitHub Organization Code for Tottori](https://github.com/code4tottori): チームを作りましょう。
 - [Knowledge Connector](http://ja.idea.linkdata.org/idea/idea1s1785i): 本イベントで集まったアイデアなどをまとめるページです
 
+### チーム
+
+順不同です。
+
+1. https://github.com/orgs/code4tottori/teams/hitoni-aeru-tottori
+2. https://github.com/orgs/code4tottori/teams/komochi40percent
+3. https://github.com/orgs/code4tottori/teams/inaba-no-shirousagi
+4. https://github.com/orgs/code4tottori/teams/murabito-a
+5. 
+6. 
+7. 
+8. 
+9. 
+10. 
+11. 
+12. 
+
 ### 各種情報
 
 - [Code for Tottori](http://code4tottori.org/): Code for Tottoriのウェブサイト
