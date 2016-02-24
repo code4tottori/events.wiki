@@ -68,7 +68,14 @@
 6. Gitterの https://gitter.im/code4tottori/events にアクセスしてみる。
 7. Gitterに `code4tottori/{自分のチーム名}` のチャンネルを作る。
 
-### 報道資料・ニュース
+
+### ニュース
+
+- 2016/2/24 日本海新聞 朝刊 ワイド鳥取
+- 2016/2/21 NHK とっとりニュース645？
+- 2016/2/21 [NHKオンライン](http://www3.nhk.or.jp/lnews/tottori/4045946521.html)
+
+### 報道資料
 
 - [鳥取県 | 県政情報の広報・広聴の報道提供資料の県政一般・報道提供資料](http://db.pref.tottori.jp/pressrelease.nsf/webview/E91470DBBE15096549257F5500093575?OpenDocument)
 - [鳥取県 | 情報政策課 イベント開催のお知らせ](http://www.pref.tottori.lg.jp/251031.htm)
