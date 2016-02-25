@@ -19,7 +19,7 @@
 |komochi40percent|[komochi40percent](https://github.com/orgs/code4tottori/teams/komochi40percent)|[![Join the chat at https://gitter.im/code4tottori/komochi40percent](https://badges.gitter.im/code4tottori/komochi40percent.svg)](https://gitter.im/code4tottori/komochi40percent)|
 |イナバの白うさぎ|[inaba-no-shirousagi](https://github.com/orgs/code4tottori/teams/inaba-no-shirousagi)|[![Join the chat at https://gitter.im/code4tottori/inaba-no-shirousagi](https://badges.gitter.im/code4tottori/inaba-no-shirousagi.svg)](https://gitter.im/code4tottori/inaba-no-shirousagi)|
 |murabito-a|[murabito-a](https://github.com/orgs/code4tottori/teams/murabito-a)|[![Join the chat at https://gitter.im/code4tottori/murabito-a](https://badges.gitter.im/code4tottori/murabito-a.svg)](https://gitter.im/code4tottori/murabito-a)|
-| | | |
+|toriffic|[toriffic](https://github.com/orgs/code4tottori/teams/toriffic)|[![Join the chat at https://gitter.im/code4tottori/toriffic](https://badges.gitter.im/code4tottori/toriffic.svg)](https://gitter.im/code4tottori/toriffic)|
 | | | |
 | | | |
 | | | |
